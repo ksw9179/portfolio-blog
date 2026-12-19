@@ -63,7 +63,7 @@ export const activities: Activity[] = [
     title: "Khlug 인공지능 머신러닝 기초 교육 강사",
     org: "경희대학교 중앙 IT 동아리",
     period: "2026.09.23 – 2026.12.02",
-    description: "In Progress",
+    description: "Completed",
   },
 ];
 
